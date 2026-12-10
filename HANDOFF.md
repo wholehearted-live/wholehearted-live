@@ -163,3 +163,12 @@ Repo moved: now github.com/wholehearted-live/wholehearted-live (old cbroadlnc UR
 - **Email Nurture Email 1** (live + repo): "Start with this short video: https://metabolicmolly.com/video" + insulin-resistance description.
   Email 4 deliberately still uses the YouTube explainer (it's about the 2-step routine).
 - [ ] Confirm with Unicity/A.I.M. that `uid=wholehearted` credits Molly on makelifebetter.info.
+
+### Dec 10, 2026 (later) — more email sign-ups (bot only)
+- EMAIL COLLECTION question is now: "Want me to keep you in the loop? I'll email you simple tips, real stories, and updates when I go live. What's the best email? (Totally optional!)"
+  (Promise matches the existing nurture series: tips = Email 2, stories = Email 5, live = Email 7. Don't promise a weekly email or the Zoom link unless the emails send them.)
+- Skip/decline no longer means "never ask again": one SECOND EMAIL ASK is allowed. It lives in AFTER THE VIDEO ("EMAIL REMINDER (required)")
+  because the rule under EMAIL COLLECTION alone was ignored in testing. Max 2 email asks per conversation; never after a 2nd no, a stop request, or an email.
+- Practice chat passed: INFO → new question → "no thanks" → video + order link → "thanks, I'll watch it tonight" → reply ends with the email reminder.
+- Seen in testing, not changed: the SMS offer did not appear after the decline, and "thanks" got a short reply instead of the ORDERING message.
+- [ ] In a week or two, compare how many new contacts have an email vs. before.
