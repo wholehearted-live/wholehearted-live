@@ -53,6 +53,27 @@
   status = 200
   force  = true
 
+# Short link the GHL bot and emails send as the FIRST link: the multilingual
+# "What is Insulin Resistance?" video, with Molly's shop link built in.
+# 302 (not 301) so browsers don't cache it and the target can be changed here.
+[[redirects]]
+  from   = "https://metabolicmolly.com/video"
+  to     = "https://makelifebetter.info/video?uid=wholehearted&lang=en&shop=https%3A%2F%2Fufeelgreat.com%2Fc%2Fwholehearted"
+  status = 302
+  force  = true
+
+[[redirects]]
+  from   = "https://www.metabolicmolly.com/video"
+  to     = "https://makelifebetter.info/video?uid=wholehearted&lang=en&shop=https%3A%2F%2Fufeelgreat.com%2Fc%2Fwholehearted"
+  status = 302
+  force  = true
+
+[[redirects]]
+  from   = "/video"
+  to     = "https://makelifebetter.info/video?uid=wholehearted&lang=en&shop=https%3A%2F%2Fufeelgreat.com%2Fc%2Fwholehearted"
+  status = 302
+  force  = true
+
 [[redirects]]
   from   = "https://metabolicmolly.com/*"
   to     = "https://wholehearted.live/:splat"
