@@ -41,8 +41,8 @@ Hi {{contact.first_name}},
 
 Thanks for chatting with me! As promised, here's everything in one place so you can look it over when you have a quiet minute.
 
-**The short video:** https://www.youtube.com/watch?v=uVgkgXNbbuo
-It explains the two-step Feel Great system my family and I use better than I can in a DM.
+**Start with this short video:** https://metabolicmolly.com/video
+It explains insulin resistance in just a few minutes, better than I can in a DM. You can pick from 17 languages.
 
 **Real stories and my own:** https://wholehearted.live/protocol
 

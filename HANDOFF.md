@@ -150,3 +150,16 @@ Repo moved: now github.com/wholehearted-live/wholehearted-live (old cbroadlnc UR
 - Gotcha: the FB trigger editor loads its saved filters as blank boxes (seen Oct and Nov). Re-enter all filters before saving, or it may overwrite them.
 
 - **Nov 9 (KB gaps):** all 17 "Knowledge gaps" in the Metabolic Molly KB answered (0 open): circulation, chronic conditions, nutrition, symptoms, sexual health, respiratory/smoking, musculoskeletal, sleep, pricing, product identification (Unicity; not sold in stores), regional availability ("check order page / I'll ask my team"), store hours (online only), provider search, advertising, privacy, referral credits, gibberish. Health answers: plain language, no medical advice, see doctor, "everyone's experience is different", offer story. Practice-chat checks passed (shipping, sleep, Rexall/store hours). Open: the "I can ask my team" promise has no follow-up mechanism (nobody is notified); check the KB gaps tab again in a week for new questions.
+
+### Dec 10, 2026 — new first link: multilingual insulin resistance video
+- **Short link** `metabolicmolly.com/video` (also www. and `wholehearted.live/video`) → 302 to
+  `makelifebetter.info/video?uid=wholehearted&lang=en&shop=https%3A%2F%2Fufeelgreat.com%2Fc%2Fwholehearted`
+  ("What is Insulin Resistance?", 17 languages, Molly's shop link built in). Set in `netlify.toml`; change the target there only.
+- **Bot prompt (live in GHL):** APPROVED OUTBOUND LINKS "Video:" line and the VIDEO message now use metabolicmolly.com/video
+  ("Start with this short video. It explains insulin resistance in a simple way, and you can pick your language: …"). Order link still sent with it.
+  Practice chat passed (INFO → email ask → "no thanks" → new VIDEO message). Repo `ghl/metabolic-coach-prompt.txt` is still outdated.
+- **Video follow-up action** condition now: "Every time I send the video link https://metabolicmolly.com/video in a message."
+  [ ] Practice chat can't show actions — confirm on the next real lead that `sent video` gets tagged / PPP Video Follow Up runs.
+- **Email Nurture Email 1** (live + repo): "Start with this short video: https://metabolicmolly.com/video" + insulin-resistance description.
+  Email 4 deliberately still uses the YouTube explainer (it's about the 2-step routine).
+- [ ] Confirm with Unicity/A.I.M. that `uid=wholehearted` credits Molly on makelifebetter.info.
