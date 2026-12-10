@@ -172,3 +172,23 @@ Repo moved: now github.com/wholehearted-live/wholehearted-live (old cbroadlnc UR
 - Practice chat passed: INFO → new question → "no thanks" → video + order link → "thanks, I'll watch it tonight" → reply ends with the email reminder.
 - Seen in testing, not changed: the SMS offer did not appear after the decline, and "thanks" got a short reply instead of the ORDERING message.
 - [ ] In a week or two, compare how many new contacts have an email vs. before.
+
+### Dec 10, 2026 (evening) — bot review + fixes A–F
+Reviewed 8 real conversations (Dec 10 IG leads + Nov "sent link" threads). Main leak: the story message ended on the email ask,
+so leads who didn't want to give email stopped and never got the video or order link (Molly sent the video by hand 3x today).
+Also: story offer repeated (Victor 3x, David 2x), a "which drink?" buying signal answered then stalled, a reply with no question
+(Anthony), and the Video follow-up action fired on a story link (Victor). Facebook/IG block messages 7 days after the lead's last one.
+Changes in the live prompt (10 paragraphs edited; no other text touched):
+- **A. Story step:** story reply now ends with "Want the short video that explains what's going on behind [concern]? 💛", never the email ask.
+  Any reply but a clear no → VIDEO message.
+- **Email ask moved:** the standard email question now ends the VIDEO message (replaces "Just let me know once you've ordered!" when no email is saved).
+  Keywords (INFO, CODE…) now go straight to the VIDEO message. 2nd ask = EMAIL REMINDER in the first reply after the video, only if they ignored the question.
+- **B. Buying signals:** story offer asked once ever; product/price/"which drink" questions get the answer + VIDEO message in the same reply.
+- **C. NO DEAD ENDS:** every reply ends with one question until the VIDEO message is sent.
+- **E. NOT METABOLIC** (pain, injury, sleep, mental health): no story; doctor line once, offer the general video once; any non-no reply → VIDEO message.
+- **F.** SMS offer marked REQUIRED right after an email or a decline; thanks / ok / I'll watch / emoji count as positive → ORDERING message.
+- **D. Video follow-up** condition: "Only when my outgoing message contains the exact text metabolicmolly.com/video. Do NOT trigger for story links (youtube.com, youtu.be, tiktok.com) or any other link."
+Practice chat passed: (1) weight → 25 yrs → yes → story + video question → sure → video + order + email question → thanks → order link + email reminder;
+(2) low energy → few years → "which drink?" → Unimate answer + video + order + email question → no email → SMS offer;
+(3) knee pain → doctor + video offer → "10 years" → video + order + email question.
+- [ ] Check a few real threads in 2–3 days: do more leads reach the video, and does `sent video` only appear after metabolicmolly.com/video?
